@@ -1,8 +1,16 @@
 *.csv
 *.h5
 *.keras
-<<<<<<< HEAD
 *.pth
-=======
-*.pth
->>>>>>> 7734461c4e2230c7d9efcf122526608ecdbb8410
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# macOS system files
+.DS_Store
+
+# IDE config
+.vscode/
