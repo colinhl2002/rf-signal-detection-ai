@@ -27,6 +27,7 @@ var NAVTREE =
   [ "PIE MSXS03 - AI for Radio Frequency Signal Detection", "index.html", [
     [ "Description", "index.html#description_main", null ],
     [ "Notes", "index.html#notes_main", null ],
+    [ "CONTRIBUTORS", "md_CONTRIBUTORS.html", null ],
     [ "PIE MSXS03 - AI for Radio Frequency Signal Detection", "md_README.html", [
       [ "Project Overview", "md_README.html#autotoc_md1", null ],
       [ "Theoretical Background", "md_README.html#autotoc_md2", [
@@ -79,7 +80,7 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "annotated.html",
-"namespacefunc__energymethod.html#a516334313c5c70bea19265f5e81a0ae0"
+"namespacefunc__energymethod.html#a42da4e175e4ffa4d25c0f1e9fd045cca"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronisation';

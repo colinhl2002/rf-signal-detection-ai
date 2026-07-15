@@ -3,10 +3,10 @@ var indexSectionsWithContent =
   0: "1234_abcdefghiklmnopqrstuw",
   1: "ds",
   2: "af",
-  3: "afr",
+  3: "acfr",
   4: "_abcfghklmpqrst",
   5: "abcdefgilmnopqrst",
-  6: "adfmprs"
+  6: "acdfmprs"
 };
 
 var indexSectionNames =
