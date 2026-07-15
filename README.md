@@ -65,9 +65,8 @@ MSXS03-AI_Radio_Frequency_Signal_Detection/
 ├── 3_results/                         # Output CSV predictions for evaluation
 │   └── (results_*.csv files)
 │
-├── docs/                              # Technical reports and results for the project
-│   ├── FicheSynthèse_MSXS-03.pdf
-│   ├── Rapport_MSXS-03.pdf
+├── docs/                              # Technical reports and documentation for the project
+│   ├── html doc.zip
 │   └── final_results.png
 │
 └── library/                           # Core modules and utility functions
@@ -169,6 +168,6 @@ Energy-based detection yields the lowest accuracy. Performance improves with Mac
 * João
 * Robin
 
-
+Thank **Jean Garnault**, Design Engineer in the Communication, Interoperability, and Networks department for **Dassault Aviation**, for his valuable guidance and insights throughout this project.
 
 *Project developed for PIE 2025 Supaero.*
